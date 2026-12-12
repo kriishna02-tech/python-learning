@@ -1,0 +1,2 @@
+# The core lessons use only the Python standard library.
+# Install NumPy and pandas separately when you reach the optional topics.

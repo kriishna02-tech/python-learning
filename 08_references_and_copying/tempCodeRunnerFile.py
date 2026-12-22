@@ -1,17 +1,23 @@
 
-# print(c)   #[10,20]
 
-# b = [40, 50]
+# a[0][1] = 5
 
-# print(a)   #[10,20]
-# print(b)   #[40,50]
+# print(a)
 
-# a = c
-# c.append(60)    #[10,20,60]
+# b = a.copy()
 
-# print(a)  #[10,20]
-# print(b)  #[40,50]
-# print(c)   #[10,20,60]
+# b[1][0] = 10
 
-# print(a is c)  #f
-# print(a is b)  #f
+# print(a)
+# print(b)
+
+# c = copy.deepcopy(a)
+
+# c[0][0] = 99
+
+# print(a)
+# print(b)
+# print(c)
+
+# print(c[0] is c[1])
+# print(a[0] is c[0])

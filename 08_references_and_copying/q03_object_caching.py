@@ -22,5 +22,5 @@ n = None
 print(m == n)                    # 7   #t
 print(m is n)                    # 8   #t
 
-print(type(p) == type(q))        # 9    #t
+print(type(p) == type(q))        # 9    #f
 print(id(m) == id(n))            # 10   #t

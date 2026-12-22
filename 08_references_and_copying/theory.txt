@@ -1,0 +1,17 @@
+Python mein list ki shallow copy banane ke four common methods hain:
+        b = a.copy()
+        b = a[:]
+        b = list(a)
+        b = copy.copy(a)  # Requires import copy
+
+
+Remember
+Operation	Original list affected?
+b.append([50, 60])	No
+b[0].append(99)	Yes — shared inner list
+b[1] = [100, 200]	No — outer reference replaced
+
+Operation	Outer list	Inner mutable lists
+b = a	Shared	Shared
+b = a.copy()	Separate	Shared
+b = copy.deepcopy(a)	Separate	Separate
